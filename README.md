@@ -8,4 +8,4 @@ Here is the demo video of the app.
 
 ## Server Repository
 Here is the server side code for this application, built using Node.js. 
-[Server Repository](https://github.com/rho023/linklive-server)
+[Server Repository](https://github.com/rohanlakhera/linklive-server)
